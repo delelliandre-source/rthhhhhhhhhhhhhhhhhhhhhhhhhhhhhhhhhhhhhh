@@ -1,15 +1,12 @@
 body {
-   height: 100vh;
+    height: 100vh;
 }
-
 form {
-   width: 300px;
+    width: 300px;
 }
-
 input {
-   border: none;
+    border: none;
 }
-
 button {
-   margin-bottom: 10px;
+    margin-bottom: 10px;
 }
